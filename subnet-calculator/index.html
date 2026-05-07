@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subnet Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Subnet Calculator</h1>
+    <p>CIDR을 입력하세요.</p>
+
+    <input id="cidrInput" type="text" placeholder="예: 192.168.1.0/24" />
+
+    <button onclick="calculateSubnet()">계산하기</button>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
