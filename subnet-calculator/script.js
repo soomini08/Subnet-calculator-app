@@ -47,11 +47,11 @@ function calculateSubnet() {
     <strong>First Usable IP:</strong> ${usableHostCount > 0 ? numberToIp(networkNum + 1) : "-"}<br>
     <strong>Last Usable IP:</strong> ${usableHostCount > 0 ? numberToIp(broadcastNum - 1) : "-"}
   `;
-document.getElementById("cidrInput").addEventListener("keypress", function(event) {
+}
+  document.getElementById("cidrInput").addEventListener("keypress", function(event) {
 
   if (event.key === "Enter") {
     calculateSubnet();
   }
 
 });
-}
